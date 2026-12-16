@@ -702,7 +702,26 @@ public:
         cout << "------------------------------------------------------------";
         set_color(White, Black);
 
-        set_cursor(0, 13);
+        do
+        {
+            set_cursor(5, 13);
+            cout << "Введiть ваше загадане число з 4 рiзних цифр: ";
+            cin >> inputValue;
+
+            if (!utils.isCorrectNumber(inputValue))
+            {
+                set_color(LightRed, Black);
+                set_cursor(5, 14);
+                cout << "Помилка. Число повинно мати 4 рiзнi цифри.";
+                set_color(White, Black);
+
+                console.clearLine(13);
+            }
+
+        } while (!utils.isCorrectNumber(inputValue));
+
+        console.clearLine(14);
+        set_cursor(0, 15);
 
         for (int step = 1; step <= maxAttempts; step++)
         {
@@ -844,7 +863,26 @@ public:
         cout << "------------------------------------------------------------";
         set_color(White, Black);
 
-        set_cursor(0, 14);
+        do
+        {
+            set_cursor(5, 14);
+            cout << "Введiть ваше загадане число з 4 рiзних цифр: ";
+            cin >> inputValue;
+
+            if (!utils.isCorrectNumber(inputValue))
+            {
+                set_color(LightRed, Black);
+                set_cursor(5, 15);
+                cout << "Помилка. Число повинно мати 4 рiзнi цифри.";
+                set_color(White, Black);
+
+                console.clearLine(14);
+            }
+
+        } while (!utils.isCorrectNumber(inputValue));
+
+        console.clearLine(15);
+        set_cursor(0, 16);
 
         for (int step = 1; step <= maxAttempts; step++)
         {
